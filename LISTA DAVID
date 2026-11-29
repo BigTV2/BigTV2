@@ -254,15 +254,17 @@ acestream://92b6ba09dae4bbb8a67a405125d08ca8d15380ee
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Lz4wVgv1/tnschnl.webp",TENNIS CHANEL OP.2
 acestream://c1e3479282920d097550ce68edbfb17888ea9474
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.1
-acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+acestream://d12ec6cf0d831af9f07cd20bc5028daa42570090
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.2
-acestream://a2d33536b7d55727c8f6bea010624d6478c3ba2d
+acestream://f989ef8595170b3d2214b0c674b66315b454fd34
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.1
-acestream://6b556144b907286ddc6dc071ecf7362b0fab5f78
+acestream://05a43bea1afc0857fa9bd063bcb40af7032c9b19
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.2
-acestream://1c15bb40e6b2d153e3b30ed28eaa057ea44c3f41
+acestream://f6339b8ae05712e26c59a2fe51e1a1af39046330
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.3
-acestream://1b2fa9271093795a60109fd708de467e5167c83c
+acestream://9f1d8af4de68af6a1a8d80f799e67cb8a12afb45
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.4
+acestream://77492ec2296eb8bddd4061ed294d803930876dfa
 #EXTINF:-1, tvg-logo="https://i.ibb.co/WWXhRTmM/F1SKI.webp" group-title="MOTOR",SKY SPORT F1 DE
 acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/k6w1nm82/servus.png",SERVUS TV DE (MOTOGP)
