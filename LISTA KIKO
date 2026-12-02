@@ -5,32 +5,34 @@ acestream://167e3b44a520cd76d4372f6d30fe6d7ccd
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GfGdvFhF/zigo1.png",ZIGGO SPORT NL
 acestream://fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/nR3Lwrf/doss.png",DAZN 2 BAR DE
-acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/FhY1zTB/dazn1.png",DAZN 1 BAR DE
+acestream://897e73c9d578848f596585314ecb9ae067c0e229
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Lzt7GjdC/pngegg.png",MATCH FOOTBALL 2 RU
 acestream://016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
-#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/qvg3xdpd/stanta1.png",SETANTA SPORTS 2 IRL
-acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/sdSkTQ1k/bein.png",BeIN SPORTS 2 FR
-acestream://edb507e38394d614c9ff55805c9d354ae13210bc
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/cH1ZfdNR/prsp1.png",PREMIER SPORTS 2 UK
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/qvg3xdpd/stanta1.png",SETANTA SPORTS 1 IRL
+acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/sdSkTQ1k/bein.png",BeIN SPORTS 1 FR
+acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
 #EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png" group-title="LA LIGA",LA LIGA OP.1
-acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49
+acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.2
-acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9
+acestream://e2e77a9286f288041a9e981b6524b655723897ec
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.3
-acestream://045fd3d76dfd193437543d8104d04d868d29bb41
+acestream://882fd5082c2848801d964b76174c8bfdc571e6f5
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.4
-acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd
+acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.5
-acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c
+acestream://cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.6
-acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2
+acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.7
-acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7
+acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/ykKYq2W/lig1.png",LA LIGA OP.8
 acestream://72626ce6e2f0dc8f0a71ac1d9b960d3cc166c86e
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/gmwnHLh/lig2.png",LA LIGA 2 OP.1
-acestream://93e21c01e9a7bc7418ac04f220ee87c3c2fddd2d
+acestream://7d1db4129f77490b289ad582beb4dae4afacfc50
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/gmwnHLh/lig2.png",LA LIGA 2 OP.2
 acestream://e26e32779e026f1c51353b8fca92860765cf8e3c
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/gmwnHLh/lig2.png",LA LIGA 2 OP.3
@@ -44,15 +46,15 @@ acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/YLvhN6L/lig6.webp",LA LIGA 6 
 acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.1
-acestream://7d898e9c227d706e5479b9b523ad615847825d14
+acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.2
-acestream://599fb52eba4bd937b2029210bdeca9f1a34a32da
+acestream://ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.3
-acestream://529f5abd2c87209f69c0727ade740ff6f160be88
+acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.4
-acestream://5bf898b0ffc2ca662b898a424a988a922ab88abd
+acestream://fb3b18df795712466fb645236c32f0d96457da8a
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.5
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+acestream://141bb34dcaba129dede41719e4a8dd9e9d039518
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/2Fcb5nr/dzn1.png",DAZN LA LIGA OP.6
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/PNSTsZ6/dzn2.png",DAZN LA LIGA 2 OP.1
@@ -66,13 +68,21 @@ acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/jRCrmtT/dzn5.webp",DAZN LA LIGA 5 
 acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png" group-title="CHAMPIONS",LIGA CAMPEONES OP.1 
-acestream://07413e8e25d03d5a775dd058ff9447eab16c5de6
+acestream://ff0e1806dc0529bc6fdf5246508813fffb3f2fd1
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.2
-acestream://66382069b0b1863428e2a107bbeb236241365e84
+acestream://210da6e1ee579e8963e62b47e943687e0c86ea03
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.3
-acestream://76f0f810b6f72d5e98d188689526a052b0900ac5
+acestream://3a996d7b2b971e9e3ddd42784081de12f8d1c483
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.4
-acestream://8ce3c02c950c857a1a258493bf2fb4628c1b48fd
+acestream://bc98b66ed40392851bcb1c9eca8166a80d880694
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.5
+acestream://76f0f810b6f72d5e98d188689526a052b0900ac5
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.6
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.7
+acestream://bb5a8bf7752e978460ee1710e5e8950a5c9e1f99
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.8
+acestream://0f0850a62ecdc4f79eec221cbebad01f3e0242bc
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/B30ZTh2/ligcamp2.png",LIGA CAMPEONES 2 OP.1
 acestream://231a1698890b6d930fc678ce8189bc7034ea2cda
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/B30ZTh2/ligcamp2.png",LIGA CAMPEONES 2 OP.2
@@ -136,11 +146,13 @@ acestream://eb1a92754ca21883e4473646eed3a5d69202e629
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GfSG090R/1REF.png",PRIMERA FERDERACION OP.4
 acestream://2042a3df45db52568fb629ca10b8b62b16c4f9d6
 #EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp" group-title="MOVISTAR+",MOVISTAR PLUS OP.1
-acestream://d2b5299ed45cbaf35482bb0869b2c2f75fbed64a
+acestream://423d84a999fde31dd1cebad55a55ae7160664b21
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.2
-acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7
+acestream://307dc7009b8649338d8325acfe18e4129239404d
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.3
-acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.3
+acestream://23b457d4c63c686f1b30589487e47343a1ed9225
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/gL8rx1B7/plus2.png",MOVISTAR PLUS 2
 acestream://fbc39d8a9e5d7c9ac6a1438d440104620f54e09c
 #EXTINF:-1, tvg-logo="https://i.ibb.co/FhY1zTB/dazn1.png" group-title="DAZN",DAZN 1 OP.1
@@ -212,7 +224,7 @@ acestream://30de10517ae304747a56addc1dfba2e963852e52
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/SXQ8SNYY/vms3.png",VAMOS 3 OP.3
 acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
 #EXTINF:-1, tvg-logo="https://i.ibb.co/tw9z7ZDM/mbaloncesto.png" group-title="BALONCESTO",MOVISTAR BALONCESTO OP.1
-acestream://7afd36951b7c47b2d784ad1282f0d8fa532d0fe0
+acestream://7d69b0c14741cacc0e851604cf34da0ca35b98d2
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/tw9z7ZDM/mbaloncesto.png",MOVISTAR BALONCESTO OP.2
 acestream://5ba57eae303be35f8b551d2ba27b27ef0dd649b0
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/k2ykcw0m/mbaloncesto2.png",MOVISTAR BALONCESTO 2
@@ -241,18 +253,22 @@ acestream://a0adfe52f8a9275067d559debe17523c655975e5
 acestream://9074d0586cce4f2be3d8966555fc3bf3f3795c1a
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Lz4wVgv1/tnschnl.webp",TENNIS CHANEL OP.1
 acestream://6945bf402126a38905b2645d61f9915a3b5a8b09
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/0w20zXb/polsatchl.png",POLSAT SPORT 1 PL (ALCARAZ)
+acestream://92b6ba09dae4bbb8a67a405125d08ca8d15380ee
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Lz4wVgv1/tnschnl.webp",TENNIS CHANEL OP.2
 acestream://c1e3479282920d097550ce68edbfb17888ea9474
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.1
-acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+acestream://d12ec6cf0d831af9f07cd20bc5028daa42570090
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.2
-acestream://a2d33536b7d55727c8f6bea010624d6478c3ba2d
+acestream://f989ef8595170b3d2214b0c674b66315b454fd34
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.1
-acestream://6b556144b907286ddc6dc071ecf7362b0fab5f78
+acestream://05a43bea1afc0857fa9bd063bcb40af7032c9b19
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.2
-acestream://1c15bb40e6b2d153e3b30ed28eaa057ea44c3f41
+acestream://f6339b8ae05712e26c59a2fe51e1a1af39046330
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.3
-acestream://1b2fa9271093795a60109fd708de467e5167c83c
+acestream://9f1d8af4de68af6a1a8d80f799e67cb8a12afb45
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/GknB3mY/dep2.png",DEPORTES 2 OP.4
+acestream://77492ec2296eb8bddd4061ed294d803930876dfa
 #EXTINF:-1, tvg-logo="https://i.ibb.co/WWXhRTmM/F1SKI.webp" group-title="MOTOR",SKY SPORT F1 DE
 acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/k6w1nm82/servus.png",SERVUS TV DE (MOTOGP)
