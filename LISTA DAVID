@@ -64,17 +64,17 @@ acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/jRCrmtT/dzn5.webp",DAZN LA LIGA 5 
 acestream://68697ea4f261289d97bbc3418ad3cbc4180aa32
 #EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png" group-title="CHAMPIONS",LIGA CAMPEONES OP.1 
-acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
+acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.2
-acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
+acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.3
-acestream://d5ead78367b0f9427ffbf2d6e32f340b65c46b13
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.4
-acestream://bc98b66ed40392851bcb1c9eca8166a80d880694
+acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.5
-acestream://76f0f810b6f72d5e98d188689526a052b0900ac5
+acestream://0841f581fedc91402372e3c9bd6479be38b82342
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.6
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+acestream://fe9b12d7022f160b896872a86926224b0cdca2ec
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.7
 acestream://bb5a8bf7752e978460ee1710e5e8950a5c9e1f99
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/dcBc7tZ/ligcamp.png",LIGA CAMPEONES OP.8
@@ -90,9 +90,11 @@ acestream://c6c9cd6cf39c3fe04d2ca3152f6ee13714cd390b
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Sm1W7xQ/ligcm2.png",LIGA CAMPEONES 3 OP.3
 acestream://e9391650a52a1fd103935e8969c2da2fdc348fbb
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/t31s3rb/ligcam4.png",LIGA CAMPEONES 4 OP.1
-acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3
+acestream://83ecdb4034be5ef94508a2251324b78533dace47
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/t31s3rb/ligcam4.png",LIGA CAMPEONES 4 OP.2
-acestream://d0b3e6728c08ff648cad74021c36a7410069160f
+acestream://fe9b12d7022f160b896872a86926224b0cdca2ec
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/t31s3rb/ligcam4.png",LIGA CAMPEONES 4 OP.3
+acestream://9dfce681b6d86bbfa1231a423a940f0869278181
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/xY8n7GL/ligcam5.png",LIGA CAMPEONES 5 OP.1
 acestream://050f7e3264a12faedaa8108384170725e06e129d
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/xY8n7GL/ligcam5.png",LIGA CAMPEONES 5 OP.2
