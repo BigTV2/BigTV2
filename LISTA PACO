@@ -93,6 +93,10 @@ acestream://acc2d46eaf6a0b4c3dbd299ffcd67c2b946c2c3e
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/FhY1zTB/dazn1.png",DAZN 1 OP.2
 acestream://7dfdad16b3f6e75015a3496f43f3a7d290f3e3bc
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/FhY1zTB/dazn1.png",DAZN 1 OP.3
+acestream://0442507113bd4a04bd70e935622c1f7ea8a24370
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/FhY1zTB/dazn1.png",DAZN 1 OP.4
+acestream://8e0c7642ec26ebf343d416f943efd795fe31f0cc
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/nR3Lwrf/doss.png",DAZN 2 OP.1
 acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/nR3Lwrf/doss.png",DAZN 2 OP.2
