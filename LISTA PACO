@@ -24,7 +24,7 @@ acestream://d43d6e5e0a6c9ec24f85bbab92d5c8a2771a1572
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/nMqYD36t/mbalon3.png",MOVISTAR BALONCESTO 3
 acestream://e675aecf437124d37f7f2daf31669f1af532a50c
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/k4sBjjCV/daznbal1.png",DAZN BALONCESTO 1 OP.1
-acestream://22943e7a224103e65392c36866f1a82376c81345
+acestream://a0d5be039ed15c6212adc34c9258f3139efa22bb
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/k4sBjjCV/daznbal1.png",DAZN BALONCESTO 1 OP.2
 acestream://0d3b8b72a2f977a96a12844f37f77813c156b89c
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.postimg.cc/k4sBjjCV/daznbal1.png",DAZN BALONCESTO 1 OP.3
@@ -43,10 +43,10 @@ acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/Hg0QpV9/mps.webp",MOVISTAR PLUS OP.3
 acestream://0b05fa66cfd62f9d4f686ff42f0c52ff3196a9fa
-#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/FbyXnW1V/dazn2por.png",DAZN 2 PT (CLASICO)
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/kVm1K1Wy/SPKLPL.png",SPORT KLUB PL (LIGA ACB)
 acestream://35575a31d76f6c5f5e9e6364dacfdeca3b85f2ee
+#EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/BxYHgsd/dazn3por.png",DAZN 3 PT
+acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/y8w9QfM/vms.webp",VAMOS OP.1
 acestream://50670fd16f98f4ba1f261e39a3bd33874e9a77db
 #EXTINF:-1, tvg-logo=#EXTINF:-1, tvg-logo="https://i.ibb.co/y8w9QfM/vms.webp",VAMOS OP.2
